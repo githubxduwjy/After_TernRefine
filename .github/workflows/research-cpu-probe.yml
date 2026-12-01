@@ -1,0 +1,26 @@
+name: TernRefine CPU research probe
+on:
+  pull_request:
+    paths: ['research-agent/**', '.agents/skills/**', 'AGENTS.md', '.github/workflows/research-cpu-probe.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu-probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Core tests
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - name: CPU smoke
+        run: PYTHONPATH=src python examples/smoke_test.py
+      - name: Toy candidate coverage
+        run: PYTHONPATH=src python research-agent/scripts/preselection_probe.py | tee preselection_result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preselection-toy-evidence
+          path: preselection_result.json
