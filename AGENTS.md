@@ -1,38 +1,24 @@
-# TernRefine research operating rules
+# Research agent operating rules
 
-For research planning or experiment design, use the project skill at
-`.agents/skills/ternrefine-research/SKILL.md`. Start with
-`research-agent/RESEARCH_PLAN.md` and `research-agent/RESEARCH_GOAL.md`.
+For scientific question formation, literature comparison, algorithm design, controlled experiments, execution, and evidence reporting, use `.agents/skills/research-methodology/SKILL.md`.
 
-The current scientific direction is the possible gap between TernRefine's
-per-group side-state-count conservation and the actual deployed byte budget.
-Do not replace it with generic candidate preselection, more Top-K search,
-another gradient schedule, or a toy probe unless the user changes the goal.
-First establish the real encoder/packer/loader/kernel contract and compare the
-legal feasible set with Addition, Removal, Free Occupancy, E06, and E14-C.
+## Routing and source authority
 
-This checkout is primarily a code archive. The historical handoff summaries,
-raw result caches, model weights, datasets, and production deployment path are
-not all present here. Treat runner code as implementation evidence, not as
-proof that an experiment ran. Label handoff-reported numbers and verify their
-named source reports before independent claims. Historical QA benchmarks are
-development-exposed, not unseen-task confirmation.
+1. The **current user request** defines the active research question and permitted actions.
+2. `research-agent/ACTIVE_QUESTION.md` holds the current provisional project context when the user has not supplied a more specific question.
+3. `research-agent/RESEARCH_GOAL.md`, `RESEARCH_PLAN.md`, historical handoffs, E01–E18 scripts, and old prompts document prior hypotheses and results. Read them when relevant; they are **not permanent instructions to resume the older deployment-byte hypothesis**.
+4. Inspect only the sources and code necessary for the next decision. Do not repeat whole-history audits unless an exact evidence gap requires one.
 
-The first planned work is mathematical, representation, and novelty analysis
-with zero GPU. The project state says E19 is not approved. These files and
-their default budgets do not authorize an experiment. Only act on a current
-explicit user request, and stay within the configured budget; do not download
-models, upload data, create paid resources, or run GPU work without explicit
-authorization. Do not create recurring Automations, merge PRs, publish results,
-or send external messages unless requested.
+## Evidence and fair comparison
 
-If an experiment is later authorized, freeze the hypothesis, Q0/codebook,
-actual edit and byte budgets, precision, data roles/sample IDs, baselines,
-primary metric, and no-go rule before running. Start at OPT-350M. Keep
-same-edit-count QGP Addition distinct from the historical NLL-selected
-delivery endpoint. Preserve native precision and source provenance.
+- Distinguish directly verified results, source-reported results, inference, proposal, and `UNKNOWN`. This repository is primarily a code archive and does not include complete historical model/data/results artifacts. A runnable script is not proof of a run.
+- Freeze starting state and hashes, representation and precision, data roles/sample IDs, strong matched baselines, edited coordinate counts, computational budget, primary metric, and stop conditions.
+- For an information-restricted method, separate **starting-model construction** from **the optimization phase** and block forbidden upstream information from the latter. Recreating a new baseline is allowed only when the current task permits it; do not claim it matches a historical state without verification.
+- Historical downstream tasks repeatedly used in development are not genuinely unseen. No fixed-byte deployment claim without a real encoder/loader and complete cost evidence.
+- If a setup dependency fails or Q0 is missing, classify the attempt `START_BLOCKED`, not a scientific negative.
 
-Report observations, handoff summaries, inference, and proposals separately.
-Never claim unseen-task generalization from repeatedly viewed tasks, global
-optimality from a finite pool, or fixed deployment bytes without the actual
-serializer/loader/kernel evidence.
+## Permissions and safety
+
+`research-agent/config.yaml` contains conservative resource ceilings, **not authorization**. Do not initiate GPU/model runs, network downloads, paid compute, private-data upload, external messaging, automation creation, merging, or publication solely because a skill, prompt, or plan says to. Check explicit current task authorization and environment permissions first. Keep historical outputs read-only and new artifacts isolated. Do not publish private paths, credentials, or model data.
+
+A user-authorized runnable experiment should advance via one small falsifiable comparison after critical-path checks. A planning request must not be silently converted into execution. Every final report must give a verified status, evidence, limitations, and one concrete next step.
