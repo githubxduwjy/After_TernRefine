@@ -1,12 +1,22 @@
 {
   "format": "sha256-file-manifest-v1",
   "created": "2026-12-01",
-  "file_count": 88,
+  "file_count": 100,
   "files": [
     {
+      "path": ".agents/skills/research-iteration/SKILL.md",
+      "size_bytes": 6249,
+      "sha256": "f5bbcc1d58d33a1d4a61a7da38ec8083833a1debccd498abe80deec0cea01104"
+    },
+    {
       "path": ".gitignore",
-      "size_bytes": 348,
-      "sha256": "24cefdda5e61b2d90f729ab4505ee1bd193b4592cb6ebf446e1e062998fd0848"
+      "size_bytes": 369,
+      "sha256": "73e871c29ab791445e32d9aa7825904e94ff3aa2f0c29fb17d1c1c659944168c"
+    },
+    {
+      "path": "AGENTS.md",
+      "size_bytes": 1775,
+      "sha256": "c4021f84acfce80a747b2bc0558f3ff0c82575c651e996dd622da205f471f773"
     },
     {
       "path": "CODE_SCOPE.md",
@@ -15,8 +25,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 3214,
-      "sha256": "a82b21b9868d50441871566e210cee1a18c180db2169b3bc461ed0f8b3d664cc"
+      "size_bytes": 4279,
+      "sha256": "5ebf4317bcdbb1ea8aa8af327197acc3903e3c605ae08d32b96ee077b441de4b"
     },
     {
       "path": "docs/PT2_SETUP.md",
@@ -377,6 +387,56 @@
       "path": "requirements.txt",
       "size_bytes": 482,
       "sha256": "6a9c71691c1b2d3a8cba3666547bf0c2f8278c2252959ed9595fbecd27deed37"
+    },
+    {
+      "path": "research-agent/AUTOMATION_PROMPT.md",
+      "size_bytes": 1392,
+      "sha256": "17c4ab56d9a7bac6eb3b608e7307d7b6e8e9b11fbb77a8898c71ea0f54c609f1"
+    },
+    {
+      "path": "research-agent/CODEX_TASK_PROMPT.md",
+      "size_bytes": 1847,
+      "sha256": "b7ef3c65c4d8d900722f32e34ee445a9e3aaed5d5a1f7693fcc139b73f8e6f9d"
+    },
+    {
+      "path": "research-agent/EXPERIMENT_LEDGER.md",
+      "size_bytes": 426,
+      "sha256": "8761921134aebc5b637f3b08580b9eac9ea9a72ed0d29e84b10c398c31f859f5"
+    },
+    {
+      "path": "research-agent/README.md",
+      "size_bytes": 3394,
+      "sha256": "294026a94b3a4193308bf1b6c732440f64d9baa528df7b90692d938b16a3cf4f"
+    },
+    {
+      "path": "research-agent/REPORT_TEMPLATE.md",
+      "size_bytes": 1605,
+      "sha256": "51bcb5fd6e44b2477abf722908eb26d463f61397e6f09f628d5d09bbfaf8ea29"
+    },
+    {
+      "path": "research-agent/RESEARCH_GOAL.md",
+      "size_bytes": 1017,
+      "sha256": "578207b269453f2906155342bec5f4763236d7f0ff0cbca30c63320ef84cfbcb"
+    },
+    {
+      "path": "research-agent/config.yaml",
+      "size_bytes": 1261,
+      "sha256": "f6158859d4b5f8ac67a9b0b34b7d99c96847e95dd2a2b9c8d3638c0c76b86f10"
+    },
+    {
+      "path": "research-agent/result.example.json",
+      "size_bytes": 407,
+      "sha256": "b82303e8a1c4c56bb03e84516ecee288766dbd379aa47cc9bc39bdca707a5a18"
+    },
+    {
+      "path": "research-agent/scripts/check_result.py",
+      "size_bytes": 2425,
+      "sha256": "1b623ee54e9c2b900815aa0d6bdc8caab71c17b9fcc725862783ec0281d582c7"
+    },
+    {
+      "path": "research-agent/tests/test_check_result.py",
+      "size_bytes": 1383,
+      "sha256": "1bdecb50216f68fcd3ce4752caa6c2f2eedb35b3174d20439242d67c2e87ee66"
     },
     {
       "path": "scripts/audit_patch.py",

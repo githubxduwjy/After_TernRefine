@@ -1,0 +1,13 @@
+{
+  "status": "NOT_RUN",
+  "repo": "owner/repo",
+  "commit": "unknown",
+  "hypothesis": "Example only: not a research result.",
+  "primary_metric": "TBD",
+  "experiment_attempted": false,
+  "commands": [],
+  "evidence_paths": [],
+  "baseline_comparable": false,
+  "limitations": "Example skeleton. No real experiment has been run.",
+  "next_experiment": "Fill goal and baseline; launch Codex Cloud task."
+}

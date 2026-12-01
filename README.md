@@ -11,7 +11,7 @@ TernRefine refines an already ternary-quantized model by changing discrete assig
 - `tests/`: CPU-level core invariants and smoke checks.
 - `remote-tools/`: selected source and analysis scripts for RQ1 E01–E18, including the post-E18 offline audit. See `remote-tools/README.md` for scope and environment assumptions.
 - `docs/`: reproducibility and external PT2 setup notes.
-- `SOURCE_MANIFEST.json`: SHA-256 and size manifest for all published files.
+- `SOURCE_MANIFEST.json`: SHA-256 and size manifest for published files (excluding the manifest itself).
 
 The repository does not contain experiment outputs, model weights, checkpoints, dataset caches, or cluster launch history.
 
@@ -55,3 +55,13 @@ The experiment-specific scripts under `remote-tools/` preserve the source used i
 - A logical ternary artifact or dense fake-quant profile is not proof of production bit-packed deployment parity.
 
 See `docs/REPRODUCIBILITY.md` and `remote-tools/README.md` for details.
+
+## Codex research-iteration configuration
+
+The repository now includes a project-level research workflow at `.agents/skills/research-iteration/SKILL.md`, with its operating rules in `AGENTS.md` and its prompts, budget, ledger, and report template under `research-agent/`. Read `research-agent/README.md` before using it.
+
+The research goal and command fields remain templates and are intentionally unfilled. The repository contains selected experiment source but does not include the historical result caches or model/data assets; do not treat the source alone as evidence or start an experiment until the goal, baseline, inputs, and current authorization are clear.
+
+Default limits in `research-agent/config.yaml` are CPU-only, at most 20 minutes, no new spend, no network, and no data upload. This configuration merge does not launch an experiment or create an Automation.
+
+Generated `research-agent/runs/` outputs are gitignored so raw logs and results are not published by default; review any artifact before explicitly sharing it.

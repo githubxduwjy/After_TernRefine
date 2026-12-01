@@ -1,0 +1,47 @@
+# Conservative defaults. Edit for your project's reality before production use.
+goal_file: "research-agent/RESEARCH_GOAL.md"
+experiment_ledger: "research-agent/EXPERIMENT_LEDGER.md"
+search_paths:
+  - "README.md"
+  - "AGENTS.md"
+  - ".agents/skills/"
+  - "docs/"
+  - "src/"
+  - "examples/"
+  - "protocols/"
+  - "remote-tools/"
+  - "results/"
+  - "research-agent/"
+
+# Optional existing experiment commands. Empty means discover from the repo
+# and explicitly explain the proposed choice in the report.
+baseline_command: ""
+tiny_experiment_command: ""
+
+budget:
+  max_wall_minutes: 20
+  max_parallel_experiments: 1
+  max_gpu_minutes: 0
+  max_new_spend_usd: 0
+  network_access: false
+  allow_external_data_upload: false
+  allow_new_paid_resources: false
+
+experiment:
+  max_candidate_ideas: 5
+  max_selected_ideas_per_run: 1
+  seeds: [0]
+  require_baseline_comparison_for_gain_claim: true
+  require_predeclared_primary_metric: true
+  min_benchmark_runs_for_strong_claim: 3 # never interpret 1-seed pilot as strong evidence
+  isolate_changes: true
+  auto_merge: false
+
+report:
+  output_dir: "research-agent/runs"
+  alert_only_when:
+    - "PROMISING"
+    - "informative_negative"
+    - "unexpected_failure"
+    - "approval_required"
+  external_messaging_enabled: false

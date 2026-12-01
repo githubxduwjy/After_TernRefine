@@ -10,6 +10,7 @@ results/
 data/
 checkpoints/
 outputs/
+research-agent/runs/
 
 # Local/runtime state
 .venv/
