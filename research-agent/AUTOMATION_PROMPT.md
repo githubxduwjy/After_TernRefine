@@ -1,9 +1,7 @@
-# Optional Codex Automation prompt: planning-only review
+# Optional recurring research review — opt-in only
 
-If the user explicitly creates a recurring review, call `$ternrefine-research` in the same configured repository. Re-read `research-agent/RESEARCH_PLAN.md`, `RESEARCH_GOAL.md`, the ledger, and any newly available original source reports. Do not merely repeat a previous conclusion.
+Use `$research-methodology` for a recurring research task **only when the user has expressly asked to create that automation**. The cadence, trigger, subject, and permitted data sources must come from the user's current request; this file defines no default recurring study.
 
-The default recurring task is **planning and evidence reconciliation only**. Reassess whether the cross-group, real-byte-budget question remains feasible and non-redundant; identify new evidence that changes its go/no-go status. Do not launch a toy probe, model evaluation, GPU run, data download, or new cloud resource. A future experiment requires a separate explicit user request.
+Read `AGENTS.md` and `research-agent/ACTIVE_QUESTION.md` for context, then look only for evidence relevant to the configured recurring question. Report what changed since the prior review and what decision the new evidence enables. Distinguish observed, reported, inferred and unknown evidence; classify a missing artifact as `START_BLOCKED`, not a scientific negative.
 
-Write a dated memo under `research-agent/runs/` only if the configured environment and data access are appropriate. Clearly label missing original reports, packer/loader/kernel, and task-family confirmation as `UNKNOWN`. Do not promote handoff summaries or source code into verified experimental findings.
-
-Do not create the Automation from this prompt. Automation creation, external messages, public results, and budget increases require a separate user request.
+A recurring review does not authorize model inference, GPU runs, downloading datasets or checkpoints, spending, publication, file deletion, or external messaging. Ask separately for any action beyond the explicitly approved recurring monitoring scope. Do not create an Automation merely because this prompt exists.
