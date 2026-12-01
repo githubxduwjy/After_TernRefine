@@ -1,12 +1,14 @@
-# Conservative defaults. Edit for your project's reality before production use.
-goal_file: "research-agent/RESEARCH_GOAL.md"
+# Conservative defaults; configuration is a resource ceiling, not authorization.
+# Current question is separate from reusable research methodology and historical plans.
+goal_file: "research-agent/ACTIVE_QUESTION.md"
 experiment_ledger: "research-agent/EXPERIMENT_LEDGER.md"
 search_paths:
   - "README.md"
   - "AGENTS.md"
   - ".agents/skills/"
+  - "research-agent/ACTIVE_QUESTION.md"
   - "docs/"
-  - "research-agent/RESEARCH_PLAN.md"
+  - "research-agent/RESEARCH_PLAN.md" # Historical context, only when relevant
   - "src/"
   - "examples/"
   - "protocols/"
@@ -14,8 +16,7 @@ search_paths:
   - "results/"
   - "research-agent/"
 
-# Optional existing experiment commands. Empty means discover from the repo
-# and explicitly explain the proposed choice in the report.
+# Empty means discover a relevant command instead of assuming a default.
 baseline_command: ""
 tiny_experiment_command: ""
 
@@ -29,12 +30,12 @@ budget:
   allow_new_paid_resources: false
 
 experiment:
-  max_candidate_ideas: 3 # keep alternatives tied to the structural research question
+  max_candidate_ideas: 3 # Alternatives for the currently specified question
   max_selected_ideas_per_run: 1
   seeds: [0]
   require_baseline_comparison_for_gain_claim: true
   require_predeclared_primary_metric: true
-  min_benchmark_runs_for_strong_claim: 3 # never interpret 1-seed pilot as strong evidence
+  min_benchmark_runs_for_strong_claim: 3 # One pilot is not confirmatory evidence
   isolate_changes: true
   auto_merge: false
 
