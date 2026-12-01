@@ -1,40 +1,30 @@
-# Codex Research Iteration Kit
+# TernRefine research workflow
 
-本配置已合并到目标仓库根目录。此说明保留配置包的使用方法；仓库根 `README.md` 提供入口。
-这套配置适用于机器学习/计算研究：读取目标与历史实验 → 给下一步 idea 排序 → 在 Codex Cloud 执行一次低成本验证 → 生成带证据的报告。
+This project workflow starts from TernRefine's structural constraint, not from a generic “idea → tiny experiment” loop. Read `RESEARCH_PLAN.md`, `RESEARCH_GOAL.md`, and `EXPERIMENT_LEDGER.md`; the root `AGENTS.md` and `.agents/skills/ternrefine-research/SKILL.md` define operating boundaries.
 
-## 快速开始
+## Current direction
 
-1. 在 Codex Cloud 中连接**正确的 GitHub 仓库与分支**，配置仓库所需的基础环境和依赖（云端是否有 GPU 需单独确认）。
-2. 本包的项目 Skill、`research-agent/` 配置与根 `AGENTS.md` 已安装。先审阅研究目标模板和预算，再决定是否使用。
-3. 编辑 `research-agent/RESEARCH_GOAL.md`，写下研究问题、指标、当前最好结果、历史实验路径、约束。若仓库文档已明确这些信息，也可以先让 Codex 自动提取并填上供审核。
-4. 编辑 `research-agent/config.yaml` 中的 `baseline_command` 与 `tiny_experiment_command`（如果项目有对应命令），或者允许 Codex 从现有脚本中选择低成本的等价命令并**明确记录选择依据**。
-5. 只有当前用户明确授权后，才在 Codex 中开启云端任务并使用 `research-agent/CODEX_TASK_PROMPT.md`。先审核一轮报告和预算执行情况。
-6. 周期 Automation 是可选项，必须在用户明确要求后单独创建；合并本配置包不会创建 Automation。通知能力因端侧设置而异；如需邮箱/聊天消息推送，请另外配置授权的消息集成。这里不会假装已经发出外部消息。
+The central question is whether per-group side-state-count conservation is stricter than the actual deployed byte constraint, and whether legal cross-group state-resource redistribution can improve unseen-task capability at the same true serialized cost.
 
-## 预设安全边界
+The first deliverable is a zero-GPU feasibility, mathematical, and non-redundancy analysis against existing Addition, Removal, Free Occupancy, E06, and E14-C results. The repo's default config does not authorize experiments. E19 is not approved, and no default CPU toy probe substitutes for the required analysis.
 
-- 默认 **CPU、单实验、20 分钟内、不得新增付费 GPU/云资源、不得泄露私有数据**。
-- 没有配置研究目标、无法比较 baseline 或无法执行实验时：报告阻塞，不虚构效果。
-- 修改保留在独立分支/工作树，不自动合并、删除历史成果或改动主分支。
-- “最小实验通过”仅说明初步证据/可运行性；不能代替多 seed / 全规模 / 显著性验证。
+## Before using this workflow
 
-## 内容结构
+1. Check whether the original handoff source reports, raw result caches, and production encoder/packer/loader/kernel are actually available. This repository contains selected source code but not those historical artifacts.
+2. Reconcile the research question and no-go conditions in `RESEARCH_PLAN.md` with the current user request.
+3. Keep the current default budget: CPU-only, 20 minutes, zero new spend, no network, and no external data upload. A higher limit requires explicit user authorization and a matching config update.
+4. Do not launch an experiment, create a scheduled Automation, publish results, or merge a PR unless the current user explicitly asks.
 
-- `AGENTS.md` — 根目录通用约束；与仓库原有说明合并。
-- `.agents/skills/research-iteration/SKILL.md` — Codex 项目级 Skill。
-- `research-agent/RESEARCH_GOAL.md` — 研究目标与评价契约。
-- `research-agent/config.yaml` — 预算、命令、路径、边界。
-- `research-agent/EXPERIMENT_LEDGER.md` — 历史/未来实验台账。
-- `research-agent/REPORT_TEMPLATE.md` — 证据化结果报告模板。
-- `research-agent/CODEX_TASK_PROMPT.md` — 首次任务提示词。
-- `research-agent/AUTOMATION_PROMPT.md` — 周期任务提示词。
-- `research-agent/scripts/check_result.py` — 结果 JSON 的最小完整性检查。
-- `research-agent/tests/test_check_result.py` — 检查器单元测试。
+## Files
 
-## 如何调用 Skills
+- `RESEARCH_PLAN.md`: scientific direction, feasibility gates, conditional experiment sequence.
+- `RESEARCH_GOAL.md`: concise research objective and evidence boundaries.
+- `EXPERIMENT_LEDGER.md`: handoff-reported historical evidence and current status.
+- `config.yaml`: budget and repository paths.
+- `REPORT_TEMPLATE.md`: research/feasibility memo; experiment section is conditional on explicit authorization.
+- `CODEX_TASK_PROMPT.md`: theory-first first task, no experiment by default.
+- `AUTOMATION_PROMPT.md`: optional planning-only review prompt; no Automation is created by this repository update.
+- `scripts/check_result.py`: structural check for a result JSON; it does not validate scientific evidence.
+- `tests/test_check_result.py`: checker tests; not run during this documentation update.
 
-Codex 可自动发现 `.agents/skills/` 下的项目级 Skill，也可以在任务描述中显式写出 `$research-iteration`。
-如果你的 Codex 运行环境可用 **Superpowers** 插件，优先借用其真实可用的技能（例如 `brainstorming`、`writing-plans`、`systematic-debugging`、`verification-before-completion`），但不能仅仅写一句“调用了”却没有实际读取和执行。
-
-Codex Cloud 是云端代码执行环境，不等于自动拥有 GPU、实验数据、外部网络或任意算力额度；以上都应以该仓库环境实测和预算为准。
+The user-supplied handoff pack is not stored in this public repository. Its numbers remain handoff-reported until their source reports or raw artifacts are available and checked.

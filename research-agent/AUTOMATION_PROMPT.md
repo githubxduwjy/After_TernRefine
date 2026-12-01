@@ -1,24 +1,9 @@
-# Codex Automation：科研滚动规划 / 每周建议执行一次
+# Optional Codex Automation prompt: planning-only review
 
-在已连接并配置好的 **同一个 Codex Cloud 仓库** 中调用
-`$research-iteration`。重新阅读研究目标与最新实验台账，不要只是
-沿用上次的结论。分析新出现的实验结果和失败信息，提出最多 5 个 Idea，
-选择信息增益最高且能在现有预算内执行的 1 个 mini-test，
-按 `research-agent/config.yaml` 的限制进行云端验证。
+If the user explicitly creates a recurring review, call `$ternrefine-research` in the same configured repository. Re-read `research-agent/RESEARCH_PLAN.md`, `RESEARCH_GOAL.md`, the ledger, and any newly available original source reports. Do not merely repeat a previous conclusion.
 
-绝不创建新付费资源、开启 GPU、自动合并、对外推送私有内容。
-当基础配置缺失或算力不足时只报告 NOT_RUN/阻塞原因，不编造数据。
-写出可审计日志/结果 JSON、更新 LATEST 和实验台账。
+The default recurring task is **planning and evidence reconciliation only**. Reassess whether the cross-group, real-byte-budget question remains feasible and non-redundant; identify new evidence that changes its go/no-go status. Do not launch a toy probe, model evaluation, GPU run, data download, or new cloud resource. A future experiment requires a separate explicit user request.
 
-只将以下内容提升为“需要我关注”的摘要：
-（a）可比较基线上的初步有希望结果，
-（b）可实质排除某假设的负面结果，
-（c）阻塞后续研究的重要失败/环境变化，
-（d）需要研究者批准的额外成本或研究方向。
-其余仅简短记录在审阅队列，避免刷屏。
-输出中始终区分观察证据、推断以及未被检验的 Idea。
+Write a dated memo under `research-agent/runs/` only if the configured environment and data access are appropriate. Clearly label missing original reports, packer/loader/kernel, and task-family confirmation as `UNKNOWN`. Do not promote handoff summaries or source code into verified experimental findings.
 
-建议在 Codex App 中先手动跑通首轮，再在 Automations 中
-设置适合项目节奏的周期（例如每周一 09:00 Asia/Singapore）。
-通过 Codex 的任务审阅队列收取结果；如希望发到邮箱/Slack，
-请另外配置已授权通知集成。
+Do not create the Automation from this prompt. Automation creation, external messages, public results, and budget increases require a separate user request.

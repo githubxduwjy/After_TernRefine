@@ -2,6 +2,8 @@
 
 This directory contains selected Python source and analysis helpers for the completed RQ1 E01–E18 research sequence. No result JSON, prediction cache, model asset, or remote launch shell script is included.
 
+These files are a historical code archive, not a declaration of the active research hypothesis. The current follow-on question and its no-go gates are in `research-agent/RESEARCH_PLAN.md`; do not infer empirical results from runner or analysis source alone.
+
 ## Scope and use
 
 - Files named `cegsp_rq1_*` are experiment runners or shared experiment helpers; `analyze_rq1_*` files analyze saved experiment outputs.

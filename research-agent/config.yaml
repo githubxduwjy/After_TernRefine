@@ -6,6 +6,7 @@ search_paths:
   - "AGENTS.md"
   - ".agents/skills/"
   - "docs/"
+  - "research-agent/RESEARCH_PLAN.md"
   - "src/"
   - "examples/"
   - "protocols/"
@@ -28,7 +29,7 @@ budget:
   allow_new_paid_resources: false
 
 experiment:
-  max_candidate_ideas: 5
+  max_candidate_ideas: 3 # keep alternatives tied to the structural research question
   max_selected_ideas_per_run: 1
   seeds: [0]
   require_baseline_comparison_for_gain_claim: true

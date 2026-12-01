@@ -1,44 +1,56 @@
-# Research iteration report — [UTC time]
+# TernRefine research memo — [date]
 
-## 一句话结论
-**[PROMISING / NEGATIVE / INCONCLUSIVE / INVALID / NOT_RUN]**
-说明“最小验证”是否真正执行，是否有可比较基线；避免夸大。
+## Decision
 
-## 研究上下文与证据
-- 研究目标：[引用 repo path]
-- 基线：[文件/commit/metric/seed/split]
-- 已有实验规律：[支持/反驳的证据路径]
-- 未解决的问题：[...]
-- 此轮使用的 Skills：[实际调用且读取的，或明确写不可用]
+**[GO_TO_MECHANISM_CARD / NO_GO / UNKNOWN / NOT_RUN]**
 
-## 下一步 Idea 排名
-| 排名 | 机制假设 | 历史证据 | 可证伪预测 | Mini-test | 时间/算力 | 信息增益 |
-| --- | --- | --- | --- | --- | --- | --- |
+This memo is [planning/feasibility analysis / an explicitly authorized experiment report]. E19 is not approved by default.
 
-## 本轮最小验证：预注册计划
-- 假设：
-- 唯一 primary metric（及方向）：
-- 比较组与控制变量：
-- 预先设定的 pass/fail/inconclusive 规则：
-- 时间/费用/GPU 上限：
+## Scientific question
 
-## 实际执行（记录，不能编造）
-- 仓库、分支、commit：
-- 环境/依赖：
-- Baseline 命令、退出码、日志：
-- Intervention 命令、退出码、日志：
-- 数据 split、样本数、种子：
-- 用时/费用/GPU：
-- 真实结果表与可视化路径：
+Does per-group side-state-count conservation impose a stricter feasible set than the actual deployed byte budget, and can legal cross-group redistribution improve unseen-task capability at unchanged actual bytes?
 
-## 解释与限制
-- 结果是否与预注册标准匹配：
-- 可能的混杂因素 / 统计不确定性：
-- 此次能支持什么、**不能**支持什么：
-- 是科研假设失败，还是代码/资源/环境失败：
+## Evidence and provenance
 
-## 给研究者的高信号摘要
-- 重要发现（有数据才写）：
-- 是否需要你作决定：
-- 下一轮最值得做的唯一实验、理由、预计成本：
-- 相关文件/PR/云端任务链接（确实存在时才写）：
+| Claim | Type (observed / handoff-reported / inference / proposal) | Source path or missing source | Limitation |
+|---|---|---|---|
+
+Distinguish repository evidence from supplied handoff summaries. The repository does not include raw historical result caches or the production packer/loader/kernel.
+
+## Representation and feasibility
+
+- Actual serializer/packer/sidecar/loader/kernel inspected:
+- Exact byte and metadata accounting:
+- Legal cross-group moves:
+- Unknown components:
+- Does equal `sum(k_g)` preserve actual bytes? Evidence:
+
+## Novelty and relation to existing methods
+
+- QGP Addition/Removal:
+- Free Occupancy:
+- E06:
+- E14-C:
+- Other relevant literature or prior implementations:
+- Exact non-redundant contribution, if any:
+
+## Mechanism and falsification
+
+- Single mechanism hypothesis:
+- Additional information used beyond QGP:
+- Why it could matter for downstream capability:
+- Independent prediction:
+- No-go observation:
+
+## Experiment status
+
+- User explicitly requested a run in this turn: [yes/no]
+- If no: **NOT_RUN**. No experiment should be launched.
+- If yes: record frozen Q0/hash, codebook, precision, same-edit-count Addition control, separate historical delivery endpoint, data roles/sample IDs, unseen-task status, primary metric, exact bytes, cost, command, exit code, logs, and predeclared stop rule.
+
+## Recommendation
+
+- Decision and rationale:
+- One next step:
+- Expected information gain:
+- Estimated cost and required authorization:

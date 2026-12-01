@@ -9,5 +9,5 @@
   "evidence_paths": [],
   "baseline_comparable": false,
   "limitations": "Example skeleton. No real experiment has been run.",
-  "next_experiment": "Fill goal and baseline; launch Codex Cloud task."
+  "next_experiment": "Complete the zero-GPU deployment-feasibility and non-redundancy analysis; do not launch an experiment without a separate user request."
 }

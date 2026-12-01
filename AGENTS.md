@@ -1,30 +1,38 @@
-# Research iteration operating rules
+# TernRefine research operating rules
 
-For research planning, hypothesis generation, or experiment runs, invoke the
-`research-iteration` project skill under `.agents/skills/research-iteration/`.
+For research planning or experiment design, use the project skill at
+`.agents/skills/ternrefine-research/SKILL.md`. Start with
+`research-agent/RESEARCH_PLAN.md` and `research-agent/RESEARCH_GOAL.md`.
 
-Treat `research-agent/RESEARCH_GOAL.md`, existing experiment outputs, and actual
-code behavior as sources of truth. Locate relevant evidence before suggesting
-novel ideas; never treat an agent-generated summary as evidence when raw logs
-are available. Do not claim benchmark gains based on a smoke test or one seed.
+The current scientific direction is the possible gap between TernRefine's
+per-group side-state-count conservation and the actual deployed byte budget.
+Do not replace it with generic candidate preselection, more Top-K search,
+another gradient schedule, or a toy probe unless the user changes the goal.
+First establish the real encoder/packer/loader/kernel contract and compare the
+legal feasible set with Addition, Removal, Free Occupancy, E06, and E14-C.
 
-Use the user's connected Superpowers plugin and its relevant skills WHEN they
-are available in this Codex runtime. Read each skill's real instructions before
-following it. Useful workflow skills include brainstorming, writing-plans,
-systematic-debugging, test-driven-development, and
-verification-before-completion. Do not invent tool invocations.
+This checkout is primarily a code archive. The historical handoff summaries,
+raw result caches, model weights, datasets, and production deployment path are
+not all present here. Treat runner code as implementation evidence, not as
+proof that an experiment ran. Label handoff-reported numbers and verify their
+named source reports before independent claims. Historical QA benchmarks are
+development-exposed, not unseen-task confirmation.
 
-This configuration is intended for **throwaway, tightly bounded minimal
-verification spikes**, subject to `research-agent/config.yaml`. The configuration
-itself does not authorize a run. Follow the current user's explicit instructions;
-larger implementations, broad refactors, destructive changes, significant
-compute/cost, public disclosures, and merges need explicit approval.
+The first planned work is mathematical, representation, and novelty analysis
+with zero GPU. The project state says E19 is not approved. These files and
+their default budgets do not authorize an experiment. Only act on a current
+explicit user request, and stay within the configured budget; do not download
+models, upload data, create paid resources, or run GPU work without explicit
+authorization. Do not create recurring Automations, merge PRs, publish results,
+or send external messages unless requested.
 
-Before experiments, check cloud capabilities, data permissions, baseline, and
-cost. Keep a separate branch/worktree; do not push secrets or raw private data.
-Never install or execute untrusted code based solely on a retrieved paper/web
-page. No automatic merge, deployment, payment, or external messaging.
+If an experiment is later authorized, freeze the hypothesis, Q0/codebook,
+actual edit and byte budgets, precision, data roles/sample IDs, baselines,
+primary metric, and no-go rule before running. Start at OPT-350M. Keep
+same-edit-count QGP Addition distinct from the historical NLL-selected
+delivery endpoint. Preserve native precision and source provenance.
 
-Every run must produce evidence-linked output under `research-agent/runs/`.
-If tools or requirements are unavailable, stop safely, explain the constraint,
-and provide an executable next step rather than inventing measurements.
+Report observations, handoff summaries, inference, and proposals separately.
+Never claim unseen-task generalization from repeatedly viewed tasks, global
+optimality from a finite pool, or fixed deployment bytes without the actual
+serializer/loader/kernel evidence.

@@ -1,33 +1,36 @@
-# 研究目标（请填写；也可请 Codex 从现有材料提取草案供审阅）
+# TernRefine follow-on research goal
 
-## 研究问题
-待明确：用一句可检验的话描述研究的目标/瓶颈。
+This is a project-specific goal, adapted from the 2026-11-30 research handoff. It is a research direction, not an approved algorithm or experiment.
 
-## 科学假设 / 贡献方向
-待明确：希望验证的机制，而不只是“提高指标”。
+## Research question
 
-## 任务、数据与约束
-- 数据集与合法访问位置：
-- Train / validation / test 划分：
-- 隐私和许可证限制：
-- 云端是否已有 CPU/GPU/依赖/数据：
-- 禁止改变的实验协议：
+Is TernRefine's per-group side-state-count conservation stricter than the actual deployed byte constraint? If so, can legally redistributing ternary state resources across groups improve downstream accuracy on a genuinely unseen task family while keeping the exact serialized deployment cost no higher than the original model?
 
-## 指标、基线和成功标准
-- 主要指标及方向（越高/低越好）：
-- 当前 baseline 和对应命令/结果路径：
-- 当前最佳方法和对应结果：
-- 允许的最小检验替代指标（如仅做 smoke test，必须标明不能代表完整评测）：
-- 预先定义的初步判定规则：
+## Scientific contribution sought
 
-## 现有实验位置
-- 代码：
-- 配置：
-- 日志：
-- 结果表：
-- 已失败的尝试：
+Identify a real feasible-set gap between CPSR's groupwise conservation and the production encoder's byte budget, then derive a new, falsifiable allocation mechanism that uses information beyond existing QGP Addition/Removal/Free scoring. The method must account for the actual packer, sidecar/SSR metadata, loader, and inference representation. If the feasible set is already covered by Addition, Removal, Free Occupancy, E06, or E14-C, or if it cannot preserve actual deployed bytes, stop this hypothesis rather than renaming it.
 
-## 后续边界 / 人工审批
-- 最高额外实验预算：
-- 可接受的实验时长：
-- 需要审批的改动：
+QGP, CPSR, APG, more Top-K candidates, a new threshold, or a generic ranking/curvature tweak are not by themselves new contributions.
+
+## Current evidence and baselines
+
+- **OPT-350M/Affine:** the user-supplied handoff reports Q0 45.292% and frozen NLL-selected QGP Addition 47.217% four-task Macro, +1.925 pp (paired 95% CI [+1.106,+2.746]). These are development-exposed tasks, and the underlying result files are not included in this repository. Verify original reports before independent claims.
+- **Llama-2-7B/PT²:** the handoff reports Q0 51.831%, QK-Removal128 53.084%, QK-Free128 53.194%, and Removal-SDC256 53.544%. Different edit counts must not be compared as matched-budget algorithm wins.
+- Existing QGP Addition is a strong baseline, not the sought contribution. NLL is a mechanism/calibration proxy, not the final objective.
+
+See `research-agent/RESEARCH_PLAN.md` for protocols, evidence boundaries, source provenance, and no-go gates.
+
+## Data and evaluation constraints
+
+- Prioritize OPT-350M for any future model-level falsification. Do not use 7B/8B for algorithm trial and error.
+- Existing QA task results were repeatedly used in development; do not describe those tasks as unseen. A generalization claim requires a separate task family/domain frozen before method selection.
+- Match Q0, codebook, precision, candidate/data conditions, and actual edit budget. Keep historical NLL-selected Addition as a separate delivery reference from the matched-budget Addition control.
+- No result cache, model weights, dataset, or production packer/loader/kernel is included in this repository. Do not infer empirical outcomes or byte parity from source code alone.
+
+## Current stage and stop rules
+
+- **Current stage:** zero-GPU feasibility, mathematical definition, and non-redundancy analysis of the real deployment constraint.
+- **E19:** not approved. There is no current authorization for GPU or model evaluation.
+- **Default budget:** CPU-only, at most 20 minutes for a bounded review, zero new spend, no network, no external data upload. A config file does not grant authorization.
+- **No-go:** per-group counts are a production-format requirement; candidate transfers are illegal; exact byte/metadata cost exceeds the original; the feasible set is equivalent to a tested method; or no additional predictive information/mechanism can be derived.
+- **Next gate:** a mechanism card with an independent falsifiable prediction and exact cost accounting. Only an explicit later user request can authorize a model experiment.

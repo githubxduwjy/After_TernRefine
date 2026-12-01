@@ -1,12 +1,12 @@
 {
   "format": "sha256-file-manifest-v1",
   "created": "2026-12-01",
-  "file_count": 100,
+  "file_count": 101,
   "files": [
     {
-      "path": ".agents/skills/research-iteration/SKILL.md",
-      "size_bytes": 6249,
-      "sha256": "f5bbcc1d58d33a1d4a61a7da38ec8083833a1debccd498abe80deec0cea01104"
+      "path": ".agents/skills/ternrefine-research/SKILL.md",
+      "size_bytes": 5095,
+      "sha256": "89a24f30b4db2b3086330516cae1e19a01097971513ba97059ed604ac3c9b714"
     },
     {
       "path": ".gitignore",
@@ -15,18 +15,18 @@
     },
     {
       "path": "AGENTS.md",
-      "size_bytes": 1775,
-      "sha256": "c4021f84acfce80a747b2bc0558f3ff0c82575c651e996dd622da205f471f773"
+      "size_bytes": 2266,
+      "sha256": "ebcec3de3970b3672051826cf20f882441fa1b7b26ca02e5a3631e4d3ad9e903"
     },
     {
       "path": "CODE_SCOPE.md",
-      "size_bytes": 907,
-      "sha256": "5d4ac705c3cfee177b90f224bb35f3a24609366f656740cf62d54ff35e58f83b"
+      "size_bytes": 1447,
+      "sha256": "6dc4971ea514803ca35742dcbfab35a94f70a0c7e8e10f2de9c328a16f339990"
     },
     {
       "path": "README.md",
-      "size_bytes": 4279,
-      "sha256": "5ebf4317bcdbb1ea8aa8af327197acc3903e3c605ae08d32b96ee077b441de4b"
+      "size_bytes": 5031,
+      "sha256": "807c43a2233b59846955628b0633a0958cf1fa0f17f6e7dff60ab94872508b06"
     },
     {
       "path": "docs/PT2_SETUP.md",
@@ -85,8 +85,8 @@
     },
     {
       "path": "remote-tools/README.md",
-      "size_bytes": 3583,
-      "sha256": "fc2f954faa957a9e03ca3a319604d75adbb7eb8ce832b8fa1573c43c6f075aa1"
+      "size_bytes": 3842,
+      "sha256": "d6dd62eff7a8c5eef2daa6e188ee600a435b53f231e000302e89554bf3419f60"
     },
     {
       "path": "remote-tools/analyze_post_e18_opt_evidence.py",
@@ -390,43 +390,48 @@
     },
     {
       "path": "research-agent/AUTOMATION_PROMPT.md",
-      "size_bytes": 1392,
-      "sha256": "17c4ab56d9a7bac6eb3b608e7307d7b6e8e9b11fbb77a8898c71ea0f54c609f1"
+      "size_bytes": 1190,
+      "sha256": "7820d28a85d498ca0a9bdfd9d88d453a52af59539fbf0dcbb9e9be40531ccba6"
     },
     {
       "path": "research-agent/CODEX_TASK_PROMPT.md",
-      "size_bytes": 1847,
-      "sha256": "b7ef3c65c4d8d900722f32e34ee445a9e3aaed5d5a1f7693fcc139b73f8e6f9d"
+      "size_bytes": 1985,
+      "sha256": "faae66828d6c632854edc17e04040f6487051f804a142b301088cff8f8ccb39f"
     },
     {
       "path": "research-agent/EXPERIMENT_LEDGER.md",
-      "size_bytes": 426,
-      "sha256": "8761921134aebc5b637f3b08580b9eac9ea9a72ed0d29e84b10c398c31f859f5"
+      "size_bytes": 3101,
+      "sha256": "ee05a7defae45a71e701e6801071fac59cfdfdb542eedd0e0c2ddf5dd7601678"
     },
     {
       "path": "research-agent/README.md",
-      "size_bytes": 3394,
-      "sha256": "294026a94b3a4193308bf1b6c732440f64d9baa528df7b90692d938b16a3cf4f"
+      "size_bytes": 2611,
+      "sha256": "fc4233e817d13a1bc0f017df7f2b43cddee5d0756ed4fc045bd1fc67be7ac178"
     },
     {
       "path": "research-agent/REPORT_TEMPLATE.md",
-      "size_bytes": 1605,
-      "sha256": "51bcb5fd6e44b2477abf722908eb26d463f61397e6f09f628d5d09bbfaf8ea29"
+      "size_bytes": 1973,
+      "sha256": "8ec28f47105edd3ecba5118961ea6630f68f47ad2981da667c782c2df292d5d3"
     },
     {
       "path": "research-agent/RESEARCH_GOAL.md",
-      "size_bytes": 1017,
-      "sha256": "578207b269453f2906155342bec5f4763236d7f0ff0cbca30c63320ef84cfbcb"
+      "size_bytes": 3641,
+      "sha256": "973f013f87f7b20c973b0b4f892a871bf7075240571bbab797d5729ea0d8c964"
+    },
+    {
+      "path": "research-agent/RESEARCH_PLAN.md",
+      "size_bytes": 8575,
+      "sha256": "1ee66186aa013ed3bf7565b4daa9d720660d39223ebab1220ad5d134d0010aa0"
     },
     {
       "path": "research-agent/config.yaml",
-      "size_bytes": 1261,
-      "sha256": "f6158859d4b5f8ac67a9b0b34b7d99c96847e95dd2a2b9c8d3638c0c76b86f10"
+      "size_bytes": 1360,
+      "sha256": "9bf16e6597f1356402802cace8d44c203306850236a80d3e45acf08913a05419"
     },
     {
       "path": "research-agent/result.example.json",
-      "size_bytes": 407,
-      "sha256": "b82303e8a1c4c56bb03e84516ecee288766dbd379aa47cc9bc39bdca707a5a18"
+      "size_bytes": 493,
+      "sha256": "c215e3b547e843bd22622056c6f901c921885f34d6695277ee7bd2ba8c7c795e"
     },
     {
       "path": "research-agent/scripts/check_result.py",

@@ -56,12 +56,16 @@ The experiment-specific scripts under `remote-tools/` preserve the source used i
 
 See `docs/REPRODUCIBILITY.md` and `remote-tools/README.md` for details.
 
-## Codex research-iteration configuration
+## TernRefine research workflow
 
-The repository now includes a project-level research workflow at `.agents/skills/research-iteration/SKILL.md`, with its operating rules in `AGENTS.md` and its prompts, budget, ledger, and report template under `research-agent/`. Read `research-agent/README.md` before using it.
+The repository includes a TernRefine-specific research workflow at `.agents/skills/ternrefine-research/SKILL.md`, with its operating rules in `AGENTS.md` and project plan, goal, budget, ledger, and report template under `research-agent/`. Read `research-agent/RESEARCH_PLAN.md` before using it.
 
-The research goal and command fields remain templates and are intentionally unfilled. The repository contains selected experiment source but does not include the historical result caches or model/data assets; do not treat the source alone as evidence or start an experiment until the goal, baseline, inputs, and current authorization are clear.
+## Follow-on research direction
 
-Default limits in `research-agent/config.yaml` are CPU-only, at most 20 minutes, no new spend, no network, and no data upload. This configuration merge does not launch an experiment or create an Automation.
+The intended follow-on asks whether TernRefine's **per-group side-state-count conservation** is stricter than the **real deployment-byte constraint**, and, if so, whether cross-group redistribution of ternary states can improve genuinely unseen downstream tasks while staying within that actual budget. This is a research question, not an established method. The first step is zero-GPU mathematical, encoding, and novelty analysis against Addition, Removal, Free Occupancy, E06, and E14-C—not another candidate-ranking or preselection variant.
+
+The handoff reports OPT-350M QGP Addition as the current tested development baseline and records that E19 has not been approved. Historical benchmark tasks are already development-exposed. The repository contains selected experiment source but not the handoff's result reports, raw caches, model/data assets, or production packer/loader/kernel; source code alone is not evidence of those results or of byte parity.
+
+Default limits in `research-agent/config.yaml` are CPU-only, at most 20 minutes, no new spend, no network, and no data upload. E19 and model/GPU experiments remain unapproved; the configuration does not grant authorization. This repository update does not launch an experiment or create an Automation.
 
 Generated `research-agent/runs/` outputs are gitignored so raw logs and results are not published by default; review any artifact before explicitly sharing it.
