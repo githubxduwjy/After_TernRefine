@@ -1,0 +1,447 @@
+{
+  "format": "sha256-file-manifest-v1",
+  "created": "2026-12-01",
+  "file_count": 88,
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 348,
+      "sha256": "24cefdda5e61b2d90f729ab4505ee1bd193b4592cb6ebf446e1e062998fd0848"
+    },
+    {
+      "path": "CODE_SCOPE.md",
+      "size_bytes": 907,
+      "sha256": "5d4ac705c3cfee177b90f224bb35f3a24609366f656740cf62d54ff35e58f83b"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3214,
+      "sha256": "a82b21b9868d50441871566e210cee1a18c180db2169b3bc461ed0f8b3d664cc"
+    },
+    {
+      "path": "docs/PT2_SETUP.md",
+      "size_bytes": 929,
+      "sha256": "a34704695ef83b78654a695921e5ad077c3ead93b4ae44e30794aa9876bcdea8"
+    },
+    {
+      "path": "docs/QWEN_PT2_STATUS.md",
+      "size_bytes": 926,
+      "sha256": "7f8fb6888fb7c0a6fc80daa99f99d2997eac0950825d4a2be23748e1ec6b650d"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "size_bytes": 4420,
+      "sha256": "b06fc5e84dc0c5c82ed3bc1c17547284b81dfed70c1f4abc7f8ce215bf5b2165"
+    },
+    {
+      "path": "examples/eval_point_llama2.py",
+      "size_bytes": 16561,
+      "sha256": "c43436d9af9d07d1ddbc02978371024ff03252240218f7778ac1eff85fb14fa0"
+    },
+    {
+      "path": "examples/eval_point_opt350m.py",
+      "size_bytes": 25621,
+      "sha256": "f5d0d287e66855bf24c2c44c207130ae225f70e41f06ef87c9f323809240ed02"
+    },
+    {
+      "path": "examples/llama2_pt2_refine.py",
+      "size_bytes": 30371,
+      "sha256": "3b9f031d59a97af8d07ea30e53d50cc51f5ecc2ddb1a7f7bb3e0390a7179af2e"
+    },
+    {
+      "path": "examples/smoke_test.py",
+      "size_bytes": 1751,
+      "sha256": "de89f664ea1b53e71c74dc86a4ad5a52c629a8761966bcd7043ca75f9fcf9157"
+    },
+    {
+      "path": "protocols/eval_point_llama2.yaml",
+      "size_bytes": 822,
+      "sha256": "a0945bfd3ad36b70fcba51f88fee8b7407fabe882d5a8b69078a9dee6d3afd8e"
+    },
+    {
+      "path": "protocols/eval_point_opt350m.yaml",
+      "size_bytes": 903,
+      "sha256": "740156df63c802b4017c816a22c673df52912e268a5710da93d63b3efa0bbd10"
+    },
+    {
+      "path": "protocols/llama2_pt2.yaml",
+      "size_bytes": 843,
+      "sha256": "ae23e615aaef614df341a800830dba36e2c1b76481f445e65d32ec64c1b02c53"
+    },
+    {
+      "path": "pyproject.toml",
+      "size_bytes": 334,
+      "sha256": "8a65aaa1061f3f8f32be902f5df1e51b8d4a985829c1afa729afbbade16e21fd"
+    },
+    {
+      "path": "remote-tools/README.md",
+      "size_bytes": 3583,
+      "sha256": "fc2f954faa957a9e03ca3a319604d75adbb7eb8ce832b8fa1573c43c6f075aa1"
+    },
+    {
+      "path": "remote-tools/analyze_post_e18_opt_evidence.py",
+      "size_bytes": 22465,
+      "sha256": "bd68fc0a1e5b097048e626c44756f35dce95e62652b401143924a54098da7155"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e02_downstream.py",
+      "size_bytes": 18907,
+      "sha256": "bebf161247f77df9aa5304334495c20853874fe990515ca4a45c85eb2e47c58a"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e03_mechanism_opt350m.py",
+      "size_bytes": 24296,
+      "sha256": "9774248fd329970e9acbce9b1b7c19fc6bf445e3f7694c2646698fd1f6dfa030"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e04_opt350m.py",
+      "size_bytes": 24149,
+      "sha256": "559eb0c6528b4c9af3adfe21922aaf66fa8c12295db4bd498361521e4d7ea44e"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e05_budget_curves_opt350m.py",
+      "size_bytes": 16586,
+      "sha256": "14ea6979618bd0d8c1d3db9612d41084cc1076cd137c69430637bc47756bbbe4"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e06_energy_opt350m.py",
+      "size_bytes": 14668,
+      "sha256": "cb4b56af4ddd01f5999ca673ff017875627a0812d92b822a4dd372a63abb2049"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e07_interactions.py",
+      "size_bytes": 3325,
+      "sha256": "8cc85290489688188d3e8b1d7c3ba5856e977f98d79e716372160e8e3236973a"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e08_finite_step.py",
+      "size_bytes": 8822,
+      "sha256": "ec53f30a40ddf11e60b3a34dfc033cc327a7f51ce0dd9ac85bb78ae3a7969768"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e09_projection.py",
+      "size_bytes": 19733,
+      "sha256": "415cdf97e1b132bd90dc0a2a509bc849c63d005565f4d713fe536023239559f5"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e10_sdc.py",
+      "size_bytes": 19529,
+      "sha256": "b85ab466d0f06de28045ef17bb49251bf6b2c92b9c2a3fd55235eb8239c97c37"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e14_budget_equivalence.py",
+      "size_bytes": 1794,
+      "sha256": "215d2f97ee02807aa3cfee5a6e9e9bc3af50176799771f9d80ceb35f5ce8e661"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e14_gradient_audit.py",
+      "size_bytes": 15828,
+      "sha256": "d0640508bf12b4ee85f11f27f67c9e04ca0120eca0e764f6da83e0b0d29e5e3e"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e14_spaces.py",
+      "size_bytes": 5406,
+      "sha256": "3e87a9646600bab2b11d8056078cb85a7ca7b8eefb3a681d5d271124ae60ead5"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e14_warm_budgets.py",
+      "size_bytes": 3671,
+      "sha256": "19c86ad492dd5606b60cd7983933dd15c20934634316e3ff81e563da601c5d6f"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e15_incumbent.py",
+      "size_bytes": 7022,
+      "sha256": "16fe3004c93ce05228620057c9c4a50795b1a4a4a37a4f3205be242adbb88331"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e16b_pilot.py",
+      "size_bytes": 13449,
+      "sha256": "c3e52782e3b037c93b39a3a7f0f94f6331c1f622d9df45231ba0d2c69f372fcf"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_e17a.py",
+      "size_bytes": 17744,
+      "sha256": "311114306904f5fa18ec319e92d1b9039d295f4cca5e496aeaccde703fd4f73e"
+    },
+    {
+      "path": "remote-tools/analyze_rq1_qdr_opt350m.py",
+      "size_bytes": 12555,
+      "sha256": "278ced2f6ff3c3bef19813ca050f51ccc8888518f9a9948ffe264e5971be2051"
+    },
+    {
+      "path": "remote-tools/audit_rq1_e16a.py",
+      "size_bytes": 3781,
+      "sha256": "0745225cac049f64f4e6ef4fc1d11f10837a52c2bba4f2bd360a444d2f711e5e"
+    },
+    {
+      "path": "remote-tools/benchmark_rq1_e05_batchsize_opt350m.py",
+      "size_bytes": 6686,
+      "sha256": "71bc4a0dc3b5e437b193869a7a75cc85ebf233231bd88f1fd14a513d24a325cb"
+    },
+    {
+      "path": "remote-tools/cegsp_e1_cross_model_apg.py",
+      "size_bytes": 26713,
+      "sha256": "e16f448c3558b81679165ab3ea49a6230e602fa66ac12a53be58738e482bda35"
+    },
+    {
+      "path": "remote-tools/cegsp_full_pt2_llama7b_p1_profile_a100.py",
+      "size_bytes": 48740,
+      "sha256": "30b15ccd25a65cc6005d238b4fa855a750c04b8dce6bc2728f6d01ed2ce3faa4"
+    },
+    {
+      "path": "remote-tools/cegsp_p7_a100_scaling.py",
+      "size_bytes": 25211,
+      "sha256": "7adec246e4e360ebd62fe7764fb83f95ef0c2eae66ff8f93a5c46cd0870a036a"
+    },
+    {
+      "path": "remote-tools/cegsp_p9s2_detached_pt2_plugin.py",
+      "size_bytes": 42009,
+      "sha256": "4405efa6da9166f7c8658e408ee7c7f4cc8b4877a48feaecde3aa2312311f4b5"
+    },
+    {
+      "path": "remote-tools/cegsp_q2_equal_budget_opt350m_a100.py",
+      "size_bytes": 50415,
+      "sha256": "b2d5fd5aa6d3c0d368e4b2ef78be5d670c752417100047e7e71810a030d9e04c"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e01_heldout_opt350m.py",
+      "size_bytes": 16140,
+      "sha256": "c6f61b4ec9f0fc5e2036d970df7c43a0b128f09ecffbc74a5bbc8fc553af4b32"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e01_occupancy_opt350m.py",
+      "size_bytes": 30909,
+      "sha256": "d316ae6f49d8cc699d7ec581aae33106c1223d6bf5db9a10d0867ce52f114c11"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e02_downstream_opt350m.py",
+      "size_bytes": 18853,
+      "sha256": "c34597c5041abe94e212319fdf3694a8a7accd41269fd121c0867da8faf2494b"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e04_evaluate_opt350m.py",
+      "size_bytes": 18062,
+      "sha256": "a681affe4d9d6c13f1616767e224745eb1c6a9d2b9052fef6d30df72617b181c"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e04_gradient_select_opt350m.py",
+      "size_bytes": 23417,
+      "sha256": "8c5a016efb8481a8fabca15360ab8764e52f31b9c3746861874b01cb2b1353d3"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e05_budget_curves_opt350m.py",
+      "size_bytes": 19483,
+      "sha256": "f9901b4061326b7e5b56fc09e198de2108358af7ba2f0150eea3f8c825a9cafa"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e06_energy_opt350m.py",
+      "size_bytes": 27250,
+      "sha256": "5b709b764130ccc148224b4cf08523187af2e2617ac357d67235173892eef783"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e06_extend_opt350m.py",
+      "size_bytes": 11964,
+      "sha256": "366cf26ddca8e58a2db9b4a19c798ea6e3d6c43dcbae5ec6bba9b096491c98ae"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e07_interactions_opt350m.py",
+      "size_bytes": 13555,
+      "sha256": "f3a078f579ef2a2909d9192daa708a7e2842aa5e84cd5ab890d4d8a165e9e763"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e08_composition_llama.py",
+      "size_bytes": 6073,
+      "sha256": "f9596881a887ad6670e154f7c3d1b001f023bea86e96bdb38aa30bc51ce1a66e"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e08_finite_step_llama.py",
+      "size_bytes": 14914,
+      "sha256": "f1a27259dc0665b264311787961b6b3101f27160278948a89d64816f28141986"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e09_projection_llama.py",
+      "size_bytes": 21769,
+      "sha256": "0b4a8a1292824cc5800fe89ebbf111e666958a5936c0e321d2d5746f4358ccc1"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e10_sdc.py",
+      "size_bytes": 28154,
+      "sha256": "bc3ffc99c0e83ae28977aaeb4c2d50c689a7f02961d4addf53b4bc2b80e3e83e"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e11_global_oracle_llama.py",
+      "size_bytes": 28831,
+      "sha256": "62b40f33ff642506bf7a55b60f980bf33325a9299281d280c952c42efba7a425"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e14_gradient_audit.py",
+      "size_bytes": 31098,
+      "sha256": "23548b5fc35016ecc9b6dd8741f1da7fe3c5b393a1acfc3ea55dffee03fbf4bd"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e14_space_reference.py",
+      "size_bytes": 19098,
+      "sha256": "c7b117b7e1ed0fbd4da9db73f4e623b0980e77368702c2f7f4072f78096ac7cc"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e15_incumbent.py",
+      "size_bytes": 10264,
+      "sha256": "a82822de4dd49a54c87b98e4a601d9034a3594a51a74274ea4cca74e00f34336"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e16_objective.py",
+      "size_bytes": 73949,
+      "sha256": "81cd6e7a784e59af65cc580f281a963033298b10f314cd2cecdeedc9586a0090"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e16_stage1.py",
+      "size_bytes": 34229,
+      "sha256": "b0feed267aff3d76033e1ac40d4f5d2746918602f1be36fd747e41474aaebfc6"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e16b_pilot.py",
+      "size_bytes": 17202,
+      "sha256": "3f601ba8c9d115edde9c084ba42026887438aa61cc161182ddbaf7d91124b7d3"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e17a.py",
+      "size_bytes": 24335,
+      "sha256": "6d3ab9a2439efff7c8d03b568020013c09ff41641deae4eb0d2e16edd40336d7"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e17a_resume.py",
+      "size_bytes": 12217,
+      "sha256": "960f32257abcc9239b6bf40451650776bf07bf2926a680212c037bde9954c2db"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e17d.py",
+      "size_bytes": 28353,
+      "sha256": "44760fc32d65e00e120f44d715e46d4480aa9f739e73a061a7d801f00b10552f"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e17d_followup.py",
+      "size_bytes": 7945,
+      "sha256": "730fe2799de6a5c9fc31664067c3c2c60ad5b187f8b4e56711bb0e2ddaeb200e"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e18_mini_downstream_opt350m.py",
+      "size_bytes": 26356,
+      "sha256": "1633bc008e50ea8470bb9546f7dfb0a136203fdcb2e778ca408416c92e282a63"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_e18_opt_stage1.py",
+      "size_bytes": 39082,
+      "sha256": "ff7ee1b8a30c2b13aa86e1574098f47efb95d07bb9564282c682dd3840b62a37"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_llama_pt2_replication.py",
+      "size_bytes": 17471,
+      "sha256": "840ecf442935abff91736f42d4bfa4e74a6d007d4c89f6eb44decd72b57ee0f3"
+    },
+    {
+      "path": "remote-tools/cegsp_rq1_qdr_opt350m.py",
+      "size_bytes": 14392,
+      "sha256": "38e5e01fde1cbb71db21e18391894080217bdf0445b2490e8a2e22189b61d3e2"
+    },
+    {
+      "path": "remote-tools/post_e18_patch_reader.py",
+      "size_bytes": 1119,
+      "sha256": "ffbdea191da40b5a9dce7d699af803147f20cdf08b3df538f42eccc317d455c5"
+    },
+    {
+      "path": "remote-tools/prepare_rq1_e16b_pilot.py",
+      "size_bytes": 6844,
+      "sha256": "620d8daea66d6ba90a953f8b3e520db10d90a0adf82765485845a01739d9fb68"
+    },
+    {
+      "path": "remote-tools/requirements-rq1-cu124.txt",
+      "size_bytes": 481,
+      "sha256": "d578ed93e2826ba72799af0fe763467e804134bee14e96ecb2436881644a74d9"
+    },
+    {
+      "path": "reproduce/eval_point_llama2.sh",
+      "size_bytes": 956,
+      "sha256": "9f77f7a2fcecf8c2a37b97b653df3437ee838cc082f94cc91c5797b9d3ca1ed1"
+    },
+    {
+      "path": "reproduce/eval_point_opt350m.sh",
+      "size_bytes": 1038,
+      "sha256": "6107be125092f4122c11b19e021d81d6f0519c7c2a0a43dcbd96ebfacf37f0f2"
+    },
+    {
+      "path": "reproduce/llama2_pt2.sh",
+      "size_bytes": 1608,
+      "sha256": "38db005b5cec61099038eb27a3147583edbdf06d2cd70c657a0acaabb4e1dc11"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 482,
+      "sha256": "6a9c71691c1b2d3a8cba3666547bf0c2f8278c2252959ed9595fbecd27deed37"
+    },
+    {
+      "path": "scripts/audit_patch.py",
+      "size_bytes": 2913,
+      "sha256": "4a42857378146b5a0a80e1bbf53d8c6c1ac7a00a034632ac950c9a7b0059794a"
+    },
+    {
+      "path": "src/ternrefine/__init__.py",
+      "size_bytes": 568,
+      "sha256": "c5c210e2fba2fe03480f3f6b88d835518697b8ec2f6df842202de902f267a125"
+    },
+    {
+      "path": "src/ternrefine/affine_adapter.py",
+      "size_bytes": 21173,
+      "sha256": "4477cd34134fec26d9c1c7d2bf8d601ba08833f08c742461fd78695be5851830"
+    },
+    {
+      "path": "src/ternrefine/artifact_state.py",
+      "size_bytes": 2537,
+      "sha256": "fb9a97314dd458a304ec0af86d62296f38f0040692e0006684be14cdc50b39b0"
+    },
+    {
+      "path": "src/ternrefine/ce_gradient.py",
+      "size_bytes": 32516,
+      "sha256": "d2e51ea62ba80c4b3f30166af4d09b36d9db587d843b54ec4a43e1a319eb528f"
+    },
+    {
+      "path": "src/ternrefine/core.py",
+      "size_bytes": 4848,
+      "sha256": "e0e6638862afb6f43fae2a74676d8100ec289912aa16c0bd0cf876bfcccbaa4a"
+    },
+    {
+      "path": "src/ternrefine/data_eval.py",
+      "size_bytes": 42982,
+      "sha256": "a25be69337804d312eb9e96faf5bbcca7ada0fa181812b9782b372699b659df8"
+    },
+    {
+      "path": "src/ternrefine/large_model_affine.py",
+      "size_bytes": 26137,
+      "sha256": "61149dfc7c56f44643da375633b24c98a2f3ea4187825eb7a8a42270d240c0b8"
+    },
+    {
+      "path": "src/ternrefine/opt350m_eval.py",
+      "size_bytes": 22458,
+      "sha256": "33b2d52fb99db194ae3051e6f0f8f05a57ab5581b33806a90fce1b2fb7c4767c"
+    },
+    {
+      "path": "src/ternrefine/pt2_hba.py",
+      "size_bytes": 24906,
+      "sha256": "d162495d61f14a97f9887148f98e7485678f0f8272ea9db8d2affda16878656d"
+    },
+    {
+      "path": "src/ternrefine/pt2_sidecar.py",
+      "size_bytes": 39613,
+      "sha256": "23b5db4b1244546fe45d6ce3d89a023b4bc963fa254677de77a5eeec2d5cbe67"
+    },
+    {
+      "path": "src/ternrefine/task_vs_reconstruction.py",
+      "size_bytes": 27154,
+      "sha256": "2b7525354dadd00d22f60f4a852b562fb78abd0d40b8b98eb8cdc6e26f2e5b75"
+    },
+    {
+      "path": "tests/test_core.py",
+      "size_bytes": 1631,
+      "sha256": "7458a9003ee5ddc60ba4a54d0ab43f2e146ea4fa94ab1325b1c58b9dd0f9b65d"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+experiment: llama2_eval_point_control
+model: meta-llama/Llama-2-7b-hf
+initializer: ordinary_affine
+group_size: 128
+threshold_factor: 0.75
+scope:
+  modules: [q_proj, k_proj]
+  layers: 32
+ranking:
+  candidates: shared_legal_cpsr_pool
+  methods: [q_point_deployed_affine, fp_point_pre_quantization]
+patch:
+  allocation: layer_balanced
+  relocations_per_layer: 16
+  relocations: 512
+  changed_coordinates: 1024
+splits:
+  fit_indices: [0, 17, 33]
+  fitting_offsets: [0, 34816, 67584]
+evaluation:
+  datasets: [wikitext2, c4]
+  metric: nll
+  downstream_selection: false
+notes:
+  - "Q-point and FP-point use the same Q0 and the same legal CPSR proposal union."
+  - "Only the gradient evaluation point changes; FP-point does not receive a private action space."
+  - "No reranking, refitting, QAT, or downstream selection is used."

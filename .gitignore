@@ -1,0 +1,32 @@
+# Models, datasets, caches, and other large artifacts
+model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.pdf
+results/
+data/
+checkpoints/
+outputs/
+
+# Local/runtime state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+*.sqlite
+*.db
+*.state.json
+.ipynb_checkpoints/
+
+# Local migration snapshots and editor files
+scratch/
+tmp/
+.idea/
+.vscode/
+*.swp
